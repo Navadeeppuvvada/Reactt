@@ -15,6 +15,11 @@ import Style from './Style.jsx'
 import MaterialUI from './MaterialUI.jsx'
 import MaterialUIBar from './MaterialUIBar.jsx'
 import MaterialUITable from './MaterialUITable.jsx'
+import FormHandle from './FormHandle.jsx'
+import UseEffectEx from './useEffectEx.jsx'
+import AxiosEx from './AxiosEx.jsx'
+import UseContextEx from './UseContextEx.jsx'
+import ApiEx from './ApiEx.jsx'
 
 
 function App() {
@@ -35,7 +40,11 @@ function App() {
     <MaterialUI/>
     <MaterialUIBar/>
    <MaterialUITable/>
-     
+   <FormHandle />
+   <UseEffectEx/>
+   <UseContextEx/>
+   <AxiosEx/>
+   <ApiEx/>
     </>
   )
 }
