@@ -1,8 +1,12 @@
 const db = require('./db');
 
 const students = [
-    { id: 4, name: "John", age:19,email:"John@gmail.com" },
-    { id: 5, name: "Munna", age:20,email:"Munna@gmail.com" }
+   
+     { id: 9, name: "Lucky", age:18,email:"Lucky@gmail.com" },
+     { id: 10, name: "chandu", age:21,email:"chandhu@gmail.com" },
+    
+
+
 ];
 
 const sql = "INSERT INTO students (id, name,age,email) VALUES ?";
